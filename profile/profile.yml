@@ -1,0 +1,92 @@
+# SYLVARQ.IGRIS profile configuration - the single source of truth.
+# Edit this file, then regenerate. Never edit README.md by hand.
+# Empty values ("" or []) are allowed: the matching section is simply hidden.
+# YAML subset used (keeps the C++ parser tiny): key: value, nested keys by
+# 2-space indent, lists with "- item", lists of maps with "- key: value".
+# Quote any value containing a colon or #.
+
+identity:
+  display_name: "SYLVARQ.IGRIS"
+  github_username: "legendjapanva-blip"
+  tagline: "Building IGRIS"
+  bio: ""                     # one or two sentences, in your own words
+  location: ""
+  profile_picture: "assets/pfp.jpg"
+  banner: "assets/banner.jpg"
+
+project:                      # swap this block to showcase a different project
+  name: "IGRIS"
+  description: "Voice-driven desktop assistant with a native HUD."   # draft, confirm
+  status: "In development"    # free text shown on the profile
+  stage: ""                   # planning | prototype | alpha | beta | stable ; empty hides the stage tracker
+  repository_url: ""          # public repo link; empty hides the link
+  stack: []                   # fill after the code audit (Phase 5)
+  implemented: []             # only features that genuinely work
+  roadmap: []                 # planned features; never shown as completed
+
+work:
+  current_role: ""
+  organization: ""
+  internship:
+    title: ""
+    organization: ""
+    period: ""
+  education:
+    degree: ""
+    college: ""
+    period: ""
+
+skills:
+  languages: []               # e.g. - C++
+  technologies: []
+  tools: []
+  currently_learning: []
+
+achievements: []              # - title: "..."   year: "..."
+certifications: []            # - name: "..."    issuer: "..."   year: "..."
+
+repositories:
+  featured: []                # - name: "repo"  description: "..."  url: "..."
+
+social:
+  github: "https://github.com/legendjapanva-blip"
+  linkedin: ""
+  x: ""
+  website: ""
+  email: ""
+
+theme:
+  background: "#05050A"
+  foreground: "#D8D8E8"
+  primary: "#7B5CFF"          # violet frame
+  core: "#7FD4FF"             # blue-white core
+  accent: "#D1173A"           # crimson highlights
+  font_stack: "'Courier New', Consolas, monospace"
+  title_font: "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+
+animation:
+  enabled: true
+  intensity: "medium"         # low | medium | high
+  speed: 1.0                  # 0.5 slow .. 2.0 fast
+  ascii_orbits: true
+  shadow_swarm: true
+  system_core: true
+  boot_log: true
+  gif_fallback: true
+
+sections:                     # false hides a section; empty ones hide anyway
+  header: true
+  identity: true
+  project: true
+  status: true
+  skills: true
+  learning: true
+  education: true
+  role: true
+  internship: true
+  achievements: true
+  stats: true
+  activity: true
+  repos: true
+  social: true
+  footer: true
