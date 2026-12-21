@@ -1,0 +1,64 @@
+name: Update contribution graphics
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"      # every 6 hours
+  workflow_dispatch:             # Actions tab -> Run workflow
+  push:
+    branches: [main]
+    paths: ["generator/**", ".github/workflows/update-profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # No third-party or GitHub-owned actions are used, so this works even when the
+      # account only allows actions owned by the repository owner.
+      - name: Checkout
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: git clone --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" .
+
+      - name: Fetch contribution data (GitHub GraphQL)
+        env:
+          # Optional: add a repo secret PROFILE_TOKEN (classic PAT with read:user) to include private contributions.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p data
+          gh api graphql -f login="${{ github.repository_owner }}" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  totalCommitContributions
+                  totalIssueContributions
+                  totalPullRequestContributions
+                  totalRepositoryContributions
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { contributionCount date weekday } }
+                  }
+                }
+              }
+            }' > data/contributions.json
+          head -c 300 data/contributions.json; echo
+
+      - name: Build generator
+        run: g++ -std=c++17 -O2 generator/src/contrib_main.cpp -o contrib
+
+      - name: Generate graphics
+        run: ./contrib data/contributions.json assets/generated
+
+      - name: Commit changes
+        run: |
+          git config user.name  "profile-bot"
+          git config user.email "profile-bot@users.noreply.github.com"
+          git add assets/generated/contrib-*.svg data/contributions.json
+          git diff --cached --quiet || git commit -m "Update contribution graphics"
+          git push
