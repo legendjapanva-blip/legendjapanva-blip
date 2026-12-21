@@ -13,7 +13,7 @@ Separate from the IGRIS codebase. This project only reads public info about it.
 - docs/                      ARCHITECTURE, later SETUP and CUSTOMIZATION
 
 ## README sections, in order
-header, identity, project, status, skills, learning, education, role,
+header, identity, project, skills, learning, education, role,
 internship, achievements, stats, activity, repos, social, footer
 
 ## Rules

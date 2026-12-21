@@ -69,16 +69,18 @@ animation:
   intensity: "medium"         # low | medium | high
   speed: 1.0                  # 0.5 slow .. 2.0 fast
   ascii_orbits: true
-  shadow_swarm: true
   system_core: true
-  boot_log: true
   gif_fallback: true
+
+activity:                      # contribution graphics (filled automatically by GitHub Actions)
+  skyline: true               # 3D contribution skyline
+  wave_and_stats: true        # weekly activity chart + stat cards
+  trace: true                 # lit-up contribution trace
 
 sections:                     # false hides a section; empty ones hide anyway
   header: true
   identity: true
   project: true
-  status: true
   skills: true
   learning: true
   education: true

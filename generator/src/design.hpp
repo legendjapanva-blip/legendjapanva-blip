@@ -77,6 +77,8 @@ inline std::string header_svg(const Theme& t, const Options& o, const Identity& 
     << "<linearGradient id=\"fade\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#fff\"/><stop offset=\"0.5\" stop-color=\"#fff\"/>"
     << "<stop offset=\"1\" stop-color=\"#000\"/></linearGradient>\n"
     << "<mask id=\"bm\"><rect width=\"" << f(bw) << "\" height=\"" << H << "\" fill=\"url(#fade)\"/></mask>\n"
+    << "<radialGradient id=\"leak\" cx=\"0.88\" cy=\"0.1\" r=\"0.7\"><stop offset=\"0\" stop-color=\"" << t.primary << "\" stop-opacity=\"0.3\"/><stop offset=\"1\" stop-color=\"" << t.primary << "\" stop-opacity=\"0\"/></radialGradient>"
+    << "<filter id=\"tg\" x=\"-10%\" y=\"-60%\" width=\"120%\" height=\"220%\"><feGaussianBlur stdDeviation=\"9\"/></filter>\n"
     << "<clipPath id=\"hc\"><rect width=\"" << W << "\" height=\"" << H << "\" rx=\"10\"/></clipPath>\n"
     << "<linearGradient id=\"vig\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0.6\" stop-color=\"" << t.bg
     << "\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"" << t.bg << "\" stop-opacity=\"0.7\"/></linearGradient>\n</defs>\n";
@@ -86,6 +88,8 @@ inline std::string header_svg(const Theme& t, const Options& o, const Identity& 
       << "\" preserveAspectRatio=\"xMinYMid slice\" mask=\"url(#bm)\"/>\n"
       << "<rect width=\"" << W << "\" height=\"" << H << "\" fill=\"url(#vig)\"/>\n";
   }
+  s << "<rect width=\"" << W << "\" height=\"" << H << "\" fill=\"url(#leak)\"/>\n"
+    << "<text x=\"" << f(tx) << "\" y=\"148\" font-family=\"" << esc(t.title_font) << "\" font-size=\"" << f(fs) << "\" font-weight=\"300\" letter-spacing=\"8\" fill=\"" << t.core << "\" opacity=\"0.22\" filter=\"url(#tg)\">" << esc(name) << "</text>\n";
   // title with crimson glitch echo
   s << "<g font-family=\"" << esc(t.title_font) << "\">\n"
     << "<text x=\"" << f(tx + 3) << "\" y=\"150\" font-size=\"" << f(fs) << "\" font-weight=\"300\" letter-spacing=\"8\" fill=\"" << t.accent
@@ -123,7 +127,8 @@ inline std::string avatar_svg(const Theme& t, const Options& o, const Identity& 
   Img im = load_image(id.pfp_path);
   std::ostringstream s;
   s << head(240, 240, "Profile picture");
-  s << "<defs><clipPath id=\"av\"><circle cx=\"120\" cy=\"120\" r=\"98\"/></clipPath></defs>\n"
+  s << "<defs><clipPath id=\"av\"><circle cx=\"120\" cy=\"120\" r=\"98\"/></clipPath><filter id=\"ag\" x=\"-30%\" y=\"-30%\" width=\"160%\" height=\"160%\"><feGaussianBlur stdDeviation=\"6\"/></filter></defs>\n"
+    << "<circle cx=\"120\" cy=\"120\" r=\"106\" fill=\"none\" stroke=\"" << t.primary << "\" stroke-width=\"8\" opacity=\"0.45\" filter=\"url(#ag)\"/>\n"
     << "<circle cx=\"120\" cy=\"120\" r=\"100\" fill=\"" << t.bg << "\"/>\n";
   if (im.ok())
     s << "<image xlink:href=\"" << im.uri << "\" x=\"22\" y=\"22\" width=\"196\" height=\"196\" preserveAspectRatio=\"xMidYMid slice\" clip-path=\"url(#av)\"/>\n";

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 276" width="1000" height="276" role="img" aria-label="CONTRIBUTION ACTIVITY">
+<rect width="1000" height="276" rx="10" fill="#05050A"/><rect x="0.5" y="0.5" width="999" height="275" rx="10" fill="none" stroke="#7B5CFF" stroke-opacity="0.4"/>
+<g font-family="'Courier New', Consolas, monospace" text-anchor="middle" fill="#D8D8E8"><text x="500" y="132" font-size="20" letter-spacing="4" opacity="0.8">CONTRIBUTION ACTIVITY</text><text x="500" y="160" font-size="15" opacity="0.5">syncing contribution data...</text><animate attributeName="opacity" values="1;0.55;1" dur="3s" repeatCount="indefinite"/></g>
+</svg>
