@@ -77,12 +77,6 @@ Building software across language models, desktop tooling, and expressive interf
 
 This is an **illustrative visualization**. No model is training and no live loss, GPU, or VRAM metrics are connected. Training telemetry can’t be read securely from a static profile README; this panel never presents simulated values as real measurements.
 
-## ◈ EDIT THE CONSOLE
-
-Change this README for the profile layout and copy. Edit [assets/companion.svg](assets/companion.svg) to change the ASCII face, colors, blink, and orbit. Edit [assets/model-demo.svg](assets/model-demo.svg) to change the network illustration. GitHub renders these as images, so its README can animate them but cannot pass mouse position into them.
-
-The contribution calendar and GitHub stat cards use public GitHub data and update independently. The neural network remains labelled as a demonstration until real training metrics are available.
-
 <div align="center">
 <sub>ROYAL FUTURISTIC INTERFACE · PUBLIC DATA · NO EXPOSED TOKENS</sub>
 </div>
