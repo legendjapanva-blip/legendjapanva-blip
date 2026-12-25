@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative neural network animation</title><desc id="desc">An animated neural network demonstration. No model is training and all metrics are unavailable.</desc>
+<defs><linearGradient id="line" x2="1"><stop stop-color="#a886ff" stop-opacity=".2"/><stop offset="1" stop-color="#70baff" stop-opacity=".35"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1000" height="320" rx="12" fill="#090810" stroke="#302a3b"/>
+<text x="28" y="35" fill="#a886ff" font-family="monospace" font-size="13" letter-spacing="3">NEURAL PATHWAY / VISUAL DEMONSTRATION</text>
+<text x="972" y="35" text-anchor="end" fill="#d6b77a" font-family="monospace" font-size="11" letter-spacing="2">NO LIVE TRAINING DATA</text>
+<g stroke="url(#line)" stroke-width="1">
+<path d="M105 102L350 83M105 102L350 150M105 102L350 217M105 160L350 83M105 160L350 150M105 160L350 217M105 218L350 83M105 218L350 150M105 218L350 217M350 83L620 102M350 83L620 160M350 83L620 218M350 150L620 102M350 150L620 160M350 150L620 218M350 217L620 102M350 217L620 160M350 217L620 218M620 102L875 130M620 160L875 130M620 218L875 130"/>
+</g>
+<g fill="#a886ff" stroke="#d7c7ff" stroke-opacity=".65" filter="url(#glow)">
+<circle cx="105" cy="102" r="6"/><circle cx="105" cy="160" r="6"/><circle cx="105" cy="218" r="6"/>
+<circle cx="350" cy="83" r="6"/><circle cx="350" cy="150" r="6"/><circle cx="350" cy="217" r="6"/>
+<circle cx="620" cy="102" r="6"/><circle cx="620" cy="160" r="6"/><circle cx="620" cy="218" r="6"/>
+<circle cx="875" cy="130" r="7"/>
+</g>
+<g fill="#70baff"><circle cx="105" cy="102" r="2"><animate attributeName="opacity" values="1;.1;1" dur="1.7s" repeatCount="indefinite"/></circle><circle cx="350" cy="150" r="2"><animate attributeName="opacity" values=".1;1;.1" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="620" cy="218" r="2"><animate attributeName="opacity" values="1;.1;1" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="875" cy="130" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle></g>
+<g fill="#777181" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle"><text x="105" y="262">INPUT</text><text x="350" y="262">HIDDEN LAYER 01</text><text x="620" y="262">HIDDEN LAYER 02</text><text x="875" y="262">OUTPUT</text></g>
+<path d="M29 281H971" stroke="#302a3b"/><text x="30" y="302" fill="#d6b77a" font-family="monospace" font-size="10" letter-spacing="2">STATUS: DEMONSTRATION</text><text x="970" y="302" text-anchor="end" fill="#948ca0" font-family="monospace" font-size="10">LOSS / GPU / VRAM: NOT CONNECTED</text>
+</svg>

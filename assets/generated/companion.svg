@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+<title id="title">IGRIS ASCII companion</title><desc id="desc">A royal violet AI companion with blinking eyes and a gently pulsing orbit. It is animated but does not track the visitor's cursor.</desc>
+<defs><radialGradient id="halo"><stop stop-color="#7559cf" stop-opacity=".22"/><stop offset="1" stop-color="#090810" stop-opacity="0"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="360" height="360" rx="18" fill="#090810"/><circle cx="180" cy="168" r="137" fill="url(#halo)"/>
+<circle cx="180" cy="168" r="119" fill="none" stroke="#9d7cff" stroke-opacity=".38"/><circle cx="180" cy="168" r="105" fill="none" stroke="#6dbdff" stroke-opacity=".16" stroke-dasharray="2 9"><animateTransform attributeName="transform" type="rotate" from="0 180 168" to="360 180 168" dur="42s" repeatCount="indefinite"/></circle>
+<ellipse cx="180" cy="168" rx="145" ry="54" fill="none" stroke="#d6b77a" stroke-opacity=".32" transform="rotate(-24 180 168)"/>
+<text x="180" y="115" text-anchor="middle" fill="#d6b77a" font-family="monospace" font-size="10" letter-spacing="3">ENTITY // 001</text>
+<g fill="#e6dcff" font-family="monospace" text-anchor="middle" filter="url(#glow)">
+<text x="180" y="164" font-size="21"> /\_/\ </text>
+<text x="180" y="194" font-size="21">( <tspan>o.o</tspan> )</text>
+<text x="180" y="224" font-size="21"> &gt; ^ &lt; </text>
+</g>
+<rect x="155" y="179" width="18" height="2" rx="1" fill="#8bcaff"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.46;.49;.52;1" dur="4.8s" repeatCount="indefinite"/></rect>
+<rect x="187" y="179" width="18" height="2" rx="1" fill="#8bcaff"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.46;.49;.52;1" dur="4.8s" repeatCount="indefinite"/></rect>
+<text x="180" y="290" text-anchor="middle" fill="#a99dbd" font-family="monospace" font-size="9" letter-spacing="2">IDLE / OBSERVING</text>
+<circle cx="180" cy="168" r="123" fill="none" stroke="#a886ff" stroke-opacity=".36" stroke-width="1"><animate attributeName="stroke-opacity" values=".15;.46;.15" dur="3.8s" repeatCount="indefinite"/></circle>
+</svg>
