@@ -12,7 +12,7 @@ namespace igris { namespace anim {
 struct Theme {
   std::string title_font = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif";
   std::string bg = "#05050A", fg = "#D8D8E8", primary = "#7B5CFF",
-              core = "#7FD4FF", accent = "#D1173A",
+              core = "#7FD4FF", accent = "#D6B77A",
               font = "'Courier New', Consolas, monospace";
 };
 struct Options {

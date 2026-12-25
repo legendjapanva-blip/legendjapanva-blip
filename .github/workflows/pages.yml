@@ -1,0 +1,41 @@
+name: Deploy command centre
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "assets/generated/contrib-*.svg"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Update contribution graphics"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    environment:
+      name: github-pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare generated activity graphics
+        run: |
+          mkdir -p docs/assets/generated
+          cp assets/generated/contrib-*.svg docs/assets/generated/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4

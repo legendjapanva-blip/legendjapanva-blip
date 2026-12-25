@@ -16,11 +16,12 @@ identity:
 
 project:                      # swap this block to showcase a different project
   name: "IGRIS"
-  description: "Voice-driven desktop assistant with a native HUD."   # draft, confirm
+  description: "A language model project written in C++."
   status: "In development"    # free text shown on the profile
   stage: ""                   # planning | prototype | alpha | beta | stable ; empty hides the stage tracker
-  repository_url: ""          # public repo link; empty hides the link
-  stack: []                   # fill after the code audit (Phase 5)
+  repository_url: "https://github.com/legendjapanva-blip/igris-llm-cpp"
+  stack:
+    - C++
   implemented: []             # only features that genuinely work
   roadmap: []                 # planned features; never shown as completed
 
@@ -60,7 +61,7 @@ theme:
   foreground: "#D8D8E8"
   primary: "#7B5CFF"          # violet frame
   core: "#7FD4FF"             # blue-white core
-  accent: "#D1173A"           # crimson highlights
+  accent: "#D6B77A"           # subtle gold highlights
   font_stack: "'Courier New', Consolas, monospace"
   title_font: "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
 
