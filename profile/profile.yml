@@ -73,10 +73,8 @@ animation:
   system_core: true
   gif_fallback: true
 
-activity:                      # contribution graphics (filled automatically by GitHub Actions)
-  skyline: true               # 3D contribution skyline
-  wave_and_stats: true        # weekly activity chart + stat cards
-  trace: true                 # lit-up contribution trace
+activity:                      # live graph is embedded from GitHub's public contribution data
+  source: "ghchart.rshah.org"
 
 sections:                     # false hides a section; empty ones hide anyway
   header: true

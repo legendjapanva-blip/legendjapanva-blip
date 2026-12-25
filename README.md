@@ -28,7 +28,15 @@ Building software across language models, desktop tooling, and expressive interf
 
 </td>
 <td width="32%" align="center">
-<img src="assets/generated/companion.svg" width="220" alt="Animated ASCII AI companion with blinking eyes and an idle pulse">
+<img src="assets/companion.svg" width="220" alt="Animated ASCII AI companion with blinking eyes and an idle pulse">
+<details>
+<summary>◈ PING THE COMPANION</summary>
+<pre>
+ /\_/\
+( ^.^ )
+ &gt; ✦ &lt;
+</pre>
+</details>
 </td>
 </tr>
 </table>
@@ -51,11 +59,7 @@ Building software across language models, desktop tooling, and expressive interf
 
 <img src="https://github-readme-stats.vercel.app/api?username=legendjapanva-blip&show_icons=true&hide=issues&theme=transparent&title_color=a886ff&text_color=d8d3e4&icon_color=d6b77a&border_color=302a3b" alt="Live public GitHub statistics">
 
-<img src="assets/generated/contrib-activity.svg" width="100%" alt="Contribution totals, current and longest streaks, and weekly activity generated from GitHub data">
-
-<img src="assets/generated/contrib-skyline.svg" width="100%" alt="Royal purple contribution calendar skyline generated from GitHub data">
-
-<img src="assets/generated/contrib-trace.svg" width="100%" alt="Animated contribution trace generated from GitHub data">
+<img src="https://ghchart.rshah.org/7B5CFF/legendjapanva-blip" width="100%" alt="Live GitHub contribution calendar for legendjapanva-blip">
 
 </div>
 
@@ -68,14 +72,16 @@ Building software across language models, desktop tooling, and expressive interf
 ## ◈ MODEL LAB
 
 <div align="center">
-<img src="assets/generated/model-demo.svg" width="100%" alt="Animated neural network training visualization, explicitly marked as a demonstration with no live model connected">
+<img src="assets/model-demo.svg" width="100%" alt="Animated neural network training visualization, explicitly marked as a demonstration with no live model connected">
 </div>
 
 This is an **illustrative visualization**. No model is training and no live loss, GPU, or VRAM metrics are connected. Training telemetry can’t be read securely from a static profile README; this panel never presents simulated values as real measurements.
 
-## ◈ INTERFACE NOTES
+## ◈ EDIT THE CONSOLE
 
-The companion and network visuals animate as SVG images. GitHub profile READMEs don’t run JavaScript or page CSS, so cursor tracking, hover-driven lighting, and a working terminal can’t run inside this page. The contribution graphics refresh through GitHub Actions when Actions is enabled for this repository.
+Change this README for the profile layout and copy. Edit [assets/companion.svg](assets/companion.svg) to change the ASCII face, colors, blink, and orbit. Edit [assets/model-demo.svg](assets/model-demo.svg) to change the network illustration. GitHub renders these as images, so its README can animate them but cannot pass mouse position into them.
+
+The contribution calendar and GitHub stat cards use public GitHub data and update independently. The neural network remains labelled as a demonstration until real training metrics are available.
 
 <div align="center">
 <sub>ROYAL FUTURISTIC INTERFACE · PUBLIC DATA · NO EXPOSED TOKENS</sub>
